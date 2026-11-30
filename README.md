@@ -192,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0304-range-sum-query-2d-immutable](https://github.com/Pali912/DSA/tree/master/0304-range-sum-query-2d-immutable) |
 | [0525-contiguous-array](https://github.com/Pali912/DSA/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Pali912/DSA/tree/master/0560-subarray-sum-equals-k) |
+| [0732-my-calendar-iii](https://github.com/Pali912/DSA/tree/master/0732-my-calendar-iii) |
 | [1480-running-sum-of-1d-array](https://github.com/Pali912/DSA/tree/master/1480-running-sum-of-1d-array) |
 ## Quicksort
 |  |
@@ -232,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0222-count-complete-tree-nodes](https://github.com/Pali912/DSA/tree/master/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/Pali912/DSA/tree/master/0268-missing-number) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/Pali912/DSA/tree/master/0532-k-diff-pairs-in-an-array) |
+| [0732-my-calendar-iii](https://github.com/Pali912/DSA/tree/master/0732-my-calendar-iii) |
 | [0754-reach-a-number](https://github.com/Pali912/DSA/tree/master/0754-reach-a-number) |
 ## Bit Manipulation
 |  |
@@ -450,4 +452,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0304-range-sum-query-2d-immutable](https://github.com/Pali912/DSA/tree/master/0304-range-sum-query-2d-immutable) |
+| [0732-my-calendar-iii](https://github.com/Pali912/DSA/tree/master/0732-my-calendar-iii) |
+## Segment Tree
+|  |
+| ------- |
+| [0732-my-calendar-iii](https://github.com/Pali912/DSA/tree/master/0732-my-calendar-iii) |
+## Ordered Set
+|  |
+| ------- |
+| [0732-my-calendar-iii](https://github.com/Pali912/DSA/tree/master/0732-my-calendar-iii) |
 <!---LeetCode Topics End-->
