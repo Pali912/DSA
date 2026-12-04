@@ -352,6 +352,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0529-minesweeper](https://github.com/Pali912/DSA/tree/master/0529-minesweeper) |
 | [0563-binary-tree-tilt](https://github.com/Pali912/DSA/tree/master/0563-binary-tree-tilt) |
+| [0662-maximum-width-of-binary-tree](https://github.com/Pali912/DSA/tree/master/0662-maximum-width-of-binary-tree) |
 | [0721-accounts-merge](https://github.com/Pali912/DSA/tree/master/0721-accounts-merge) |
 | [0802-find-eventual-safe-states](https://github.com/Pali912/DSA/tree/master/0802-find-eventual-safe-states) |
 | [1254-number-of-closed-islands](https://github.com/Pali912/DSA/tree/master/1254-number-of-closed-islands) |
@@ -359,6 +360,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0529-minesweeper](https://github.com/Pali912/DSA/tree/master/0529-minesweeper) |
+| [0662-maximum-width-of-binary-tree](https://github.com/Pali912/DSA/tree/master/0662-maximum-width-of-binary-tree) |
 | [0721-accounts-merge](https://github.com/Pali912/DSA/tree/master/0721-accounts-merge) |
 | [0802-find-eventual-safe-states](https://github.com/Pali912/DSA/tree/master/0802-find-eventual-safe-states) |
 | [1254-number-of-closed-islands](https://github.com/Pali912/DSA/tree/master/1254-number-of-closed-islands) |
@@ -380,12 +382,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/Pali912/DSA/tree/master/0222-count-complete-tree-nodes) |
 | [0563-binary-tree-tilt](https://github.com/Pali912/DSA/tree/master/0563-binary-tree-tilt) |
+| [0662-maximum-width-of-binary-tree](https://github.com/Pali912/DSA/tree/master/0662-maximum-width-of-binary-tree) |
 | [1104-path-in-zigzag-labelled-binary-tree](https://github.com/Pali912/DSA/tree/master/1104-path-in-zigzag-labelled-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/Pali912/DSA/tree/master/0222-count-complete-tree-nodes) |
 | [0563-binary-tree-tilt](https://github.com/Pali912/DSA/tree/master/0563-binary-tree-tilt) |
+| [0662-maximum-width-of-binary-tree](https://github.com/Pali912/DSA/tree/master/0662-maximum-width-of-binary-tree) |
 | [1104-path-in-zigzag-labelled-binary-tree](https://github.com/Pali912/DSA/tree/master/1104-path-in-zigzag-labelled-binary-tree) |
 ## String Matching
 |  |
