@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0321-create-maximum-number](https://github.com/Pali912/DSA/tree/master/0321-create-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Pali912/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0525-contiguous-array](https://github.com/Pali912/DSA/tree/master/0525-contiguous-array) |
+| [0526-beautiful-arrangement](https://github.com/Pali912/DSA/tree/master/0526-beautiful-arrangement) |
 | [0529-minesweeper](https://github.com/Pali912/DSA/tree/master/0529-minesweeper) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/Pali912/DSA/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Pali912/DSA/tree/master/0560-subarray-sum-equals-k) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0241-different-ways-to-add-parentheses](https://github.com/Pali912/DSA/tree/master/0241-different-ways-to-add-parentheses) |
 | [0264-ugly-number-ii](https://github.com/Pali912/DSA/tree/master/0264-ugly-number-ii) |
 | [0509-fibonacci-number](https://github.com/Pali912/DSA/tree/master/0509-fibonacci-number) |
+| [0526-beautiful-arrangement](https://github.com/Pali912/DSA/tree/master/0526-beautiful-arrangement) |
 | [0639-decode-ways-ii](https://github.com/Pali912/DSA/tree/master/0639-decode-ways-ii) |
 | [0788-rotated-digits](https://github.com/Pali912/DSA/tree/master/0788-rotated-digits) |
 | [0877-stone-game](https://github.com/Pali912/DSA/tree/master/0877-stone-game) |
@@ -244,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0222-count-complete-tree-nodes](https://github.com/Pali912/DSA/tree/master/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/Pali912/DSA/tree/master/0268-missing-number) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Pali912/DSA/tree/master/0405-convert-a-number-to-hexadecimal) |
+| [0526-beautiful-arrangement](https://github.com/Pali912/DSA/tree/master/0526-beautiful-arrangement) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Pali912/DSA/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Minimax
 |  |
@@ -314,6 +317,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Pali912/DSA/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/Pali912/DSA/tree/master/0039-combination-sum) |
 | [0131-palindrome-partitioning](https://github.com/Pali912/DSA/tree/master/0131-palindrome-partitioning) |
+| [0526-beautiful-arrangement](https://github.com/Pali912/DSA/tree/master/0526-beautiful-arrangement) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -468,4 +472,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0732-my-calendar-iii](https://github.com/Pali912/DSA/tree/master/0732-my-calendar-iii) |
+## Bitmask
+|  |
+| ------- |
+| [0526-beautiful-arrangement](https://github.com/Pali912/DSA/tree/master/0526-beautiful-arrangement) |
 <!---LeetCode Topics End-->
